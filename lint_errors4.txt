@@ -1,0 +1,6 @@
+
+> react-example@0.0.0 lint
+> tsc --noEmit
+
+src/components/common/UserProfileModal.tsx(944,18): error TS17008: JSX element 'div' has no corresponding closing tag.
+src/components/common/UserProfileModal.tsx(1036,20): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?

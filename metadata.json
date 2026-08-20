@@ -1,0 +1,8 @@
+{
+  "name": "Spardha",
+  "description": "Comprehensive sports management platform for Athletes, Organizers, and Admins across India with Google Workspace and Maps integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
